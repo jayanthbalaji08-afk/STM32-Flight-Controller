@@ -12,7 +12,7 @@ A custom 4-layer, 50 x 50 mm flight controller designed in KiCad 9 around the **
 
 | Item | Detail |
 |---|---|
-| MCU | STM32H743VIT6, 8 MHz-class crystal (3225) |
+| MCU | STM32H743VIT6 with an external 3225 crystal |
 | IMU | InvenSense MPU-6000 (SPI) |
 | Barometer | Bosch BMP280 (I2C) |
 | Black box | microSD socket |
