@@ -1,0 +1,353 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9562c755-8586-47f6-afd4-fd1aa044ce4f")
+	(paper "A3")
+	(title_block
+		(title "STM32F405 Flight Controller")
+		(rev "B")
+	)
+	(lib_symbols)
+	(sheet
+		(at 16.51 17.78)
+		(size 54.61 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3221941c-d31d-490e-a6f4-132a76355211")
+		(property "Sheetname" "BEC"
+			(at 16.51 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 16.51 86.9446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "STM32_FC"
+				(path "/9562c755-8586-47f6-afd4-fd1aa044ce4f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 261.62 17.78)
+		(size 52.07 67.31)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "44dcc096-b9c2-49d5-9d60-0d1739a446f2")
+		(property "Sheetname" "GYRO"
+			(at 261.62 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GYRO.kicad_sch"
+			(at 261.62 85.6746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "STM32_FC"
+				(path "/9562c755-8586-47f6-afd4-fd1aa044ce4f"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 17.78)
+		(size 52.07 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "59a0eee6-a380-4aa0-b614-dba81716e1fd")
+		(property "Sheetname" "MICROPROCESSOR"
+			(at 203.2 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MICROPROCESSOR.kicad_sch"
+			(at 203.2 86.9446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "STM32_FC"
+				(path "/9562c755-8586-47f6-afd4-fd1aa044ce4f"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 81.28 100.33)
+		(size 55.88 69.85)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9cbf0a75-6e68-44a6-a6d5-3a14307b0fac")
+		(property "Sheetname" "CONNECTORS"
+			(at 81.28 99.6184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CONNECTORS.kicad_sch"
+			(at 81.28 170.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "STM32_FC"
+				(path "/9562c755-8586-47f6-afd4-fd1aa044ce4f"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 318.77 17.78)
+		(size 53.34 67.31)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a5c57ec2-a7c7-4833-acd7-9d1e4b4e21f5")
+		(property "Sheetname" "BMP280"
+			(at 318.77 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BMP280.kicad_sch"
+			(at 318.77 85.6746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "STM32_FC"
+				(path "/9562c755-8586-47f6-afd4-fd1aa044ce4f"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 81.28 17.78)
+		(size 54.61 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "bd55b524-e805-4d4a-b6bc-4a6d340d97ef")
+		(property "Sheetname" "ESC CONNECT"
+			(at 81.28 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ESC CONNECT.kicad_sch"
+			(at 81.28 86.9446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "STM32_FC"
+				(path "/9562c755-8586-47f6-afd4-fd1aa044ce4f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 143.51 17.78)
+		(size 52.07 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c3d623c4-c796-4f18-bfaf-7fb949d23f8b")
+		(property "Sheetname" "USB_C"
+			(at 143.51 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB_C.kicad_sch"
+			(at 143.51 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "STM32_FC"
+				(path "/9562c755-8586-47f6-afd4-fd1aa044ce4f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 16.51 100.33)
+		(size 53.34 69.85)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ec01b810-a55c-4cbe-bddc-a0a6e3a35330")
+		(property "Sheetname" "BLACK_BOX"
+			(at 16.51 99.6184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BLACK_BOX.kicad_sch"
+			(at 16.51 170.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "STM32_FC"
+				(path "/9562c755-8586-47f6-afd4-fd1aa044ce4f"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
