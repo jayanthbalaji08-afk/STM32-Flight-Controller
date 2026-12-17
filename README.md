@@ -25,6 +25,18 @@ A custom 4-layer, 50 x 50 mm flight controller designed in KiCad 9 around the **
 
 UARTs 1, 3, 4, 6 and 8, I2C1, SWD programming header, receiver, telemetry, GPS, VTX, lidar / optical sensor, buzzer, addressable LED strip, 3 servo PWM outputs (S9-S11) and an 8-pin ESC connector.
 
+## PCB layout
+
+Routed tracks and filled copper zones, one image per layer (bottom layer shown mirrored, as seen from underneath).
+
+| F.Cu (top) | In1.Cu |
+|---|---|
+| ![Top copper](docs/images/layout-top-copper.png) | ![Inner 1](docs/images/layout-inner1-copper.png) |
+
+| In2.Cu | B.Cu (bottom) |
+|---|---|
+| ![Inner 2](docs/images/layout-inner2-copper.png) | ![Bottom copper](docs/images/layout-bottom-copper.png) |
+
 ## Repository layout
 
 ```
